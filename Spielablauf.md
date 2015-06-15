@@ -1,6 +1,22 @@
-Spielablauf um das Spielziel möglichst schnell zu erreichen:
-* Die Oma ist im Keller und muss die Kiste aus dem Gerümpelkeller holen. 
-* Wenn die Oma mit der Kiste vor der Tür steht muss sie diese ablegen um die Tür zu öffnen. Während des Öffnens der Tür sieht die Oma die Kiste nicht. Wenn die Tür geöffnet wurde ist die Kiste verschwunden.
+## Spielablauf um das Spielziel möglichst schnell zu erreichen:
+
+### Spielzustand 1:
+> Die Oma betritt die Kellertreppe von oben. Der Spieler erhällt den Auftrag eine Kiste mit Weihnachtsschmuck (oder Fotoalben (wertvolle Erinnerungen)) zu besorgen.
+
+* Der Keller sieht sehr gewöhnlich aus. 
+* Die Kiste befindet sich im Gerümpelkeller, sieht steht auf einer Ablage an der Kante.
+  * Kommt der Spieler ihr nahe fällt sie von der Ablage herunter
+     * → erhöhter Herzschlag, Schmerzen? → Die Kiste ist wichtig und darf nicht Kaput oder Verloren gehen.
+
+* Die Oma versucht den Keller mit der Kiste zu Verlassen.
+* Zum Öffnen von Türen muss die Kiste abgestellt werden. Am Kopf der Treppe, wenn die Kellertür geöffnet werden soll, verschwindet die Kiste. (Schleifspuren auf dem Boden?)
+
+### Spielzustand 2:
+
+> Die Oma steht am Kopf der Treppe. Die Kiste ist verschwunden und der Keller lässt sich nicht verlassen. (Oma gerät in Panik bis die Kiste in Sichtweite ist ?)
+
+*******
+
 * Die Oma muss die Kiste erneut aus dem Gerümpelkeller holen.
 * Wenn die Oma mit der Kiste in der Nähe der Tür ist, hört sie einen Akkuschrauber und schnelle Schritte. Die Tür wurde zugeschraubt und kann nicht geöffnet werden.
 * Die Oma muss in den Werkraum um einen Akkuschrauber zu holen. Wenn sie den Raum betritt brennt die Glühbirne in dem Raum durch und die Sicherung springt raus. Eine Taschenlampe leuchtet sie an.
