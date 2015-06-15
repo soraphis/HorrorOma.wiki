@@ -1,0 +1,14 @@
+# Tools
+* [Trello](https://trello.com/b/ysF2Zmun/horror-oma-roadmap): Tool zur Verwaltung von Aufgaben im Team
+* [Dropbox - read-only-link]()
+* [Genetica] (http://www.spiralgraphics.biz/genetica/download_previous.htm)
+
+# Listen
+* [Liste aller 3D-Modelle](https://docs.google.com/document/d/1zuOLWJ3zQZrGRbWQG42yt19lSJVyXblHGNTsUccmKDU/edit)
+
+# Informationsmaterial
+* [Why Are Things Creepy? - Youtube](https://www.youtube.com/watch?v=PEikGKDVsCc)
+
+# Veraltet
+* [Spielablauf in Google Docs](https://docs.google.com/document/d/16Ywe-vGYAPlWCpHGnTPfjF1UzaWwu75NrPV6FHrtHgI/edit): Ausführlicher Spielablauf mit zusätzlichen Ideen
+* [Kellerkinder in Dropbox](https://www.dropbox.com/sh/y9xxmb7bnu94cay/AADc4NxSbbehleGaNxCHRupza?dl=0): Dokumente zur ursprünglichen Idee
