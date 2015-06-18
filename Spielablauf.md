@@ -5,7 +5,7 @@
 
 * Der Keller sieht sehr gewöhnlich aus. 
 * Die Kiste befindet sich im Gerümpelkeller, sieht steht auf einer Ablage an der Kante.
-  * Kommt der Spieler ihr nahe fällt sie von der Ablage herunter
+  * Kommt die Oma ihr nahe fällt sie von der Ablage herunter
      * → erhöhter Herzschlag, Schmerzen? → Die Kiste ist wichtig und darf nicht Kaput oder Verloren gehen.
 
 * Die Oma versucht den Keller mit der Kiste zu Verlassen.
@@ -15,10 +15,24 @@
 
 > Die Oma steht am Kopf der Treppe. Die Kiste ist verschwunden und der Keller lässt sich nicht verlassen. (Oma gerät in Panik bis die Kiste in Sichtweite ist ?)
 
-*******
+* Die Objekte im Gerümpelkeller wurden leicht umgestellt
+* Die Kiste befindet sich in der nähe ihrer ursprünglichen Position
+* Hebt die Oma die Kiste auf, ist für den Spieler hörber, dass jemand an der Kellertür arbeitet (Akkuschrauber)
+   * Kurz bevor der Spieler den Gerümpelkeller verlässt (oder nach einer gewissen zeit?), hört man jemanden die Treppe herunter stürmen und kurz darauf eine Tür zuschlagen.
+   * Der Boiler beginnt zu brummen.
 
-* Die Oma muss die Kiste erneut aus dem Gerümpelkeller holen.
-* Wenn die Oma mit der Kiste in der Nähe der Tür ist, hört sie einen Akkuschrauber und schnelle Schritte. Die Tür wurde zugeschraubt und kann nicht geöffnet werden.
+* Erreichte die Oma den Kopf der Treppe stellt der Spieler fest, dass die Tür verschlossen ist.
+
+### Spielzustand 3:
+
+> Die Oma steht am Kopf der Treppe. Die Kiste in der Hand. Die Tür zum Keller verschlossen.
+
+* Der Keller wirkt düsterer (tiefere schatten, leichte risse an den wänden, ungeziefer (spinnen))
+* Das Boiler-brummen ist klar zu hören
+* Die Objekte im Gerümpelkeller wurden leicht umgestellt
+
+
+*******
 * Die Oma muss in den Werkraum um einen Akkuschrauber zu holen. Wenn sie den Raum betritt brennt die Glühbirne in dem Raum durch und die Sicherung springt raus. Eine Taschenlampe leuchtet sie an.
 * Die Oma muss in den Elektroraum um das Licht zu reparieren. Dazu muss sie die Taschenlampe immer so positionieren, dass sie und die Kiste im Licht stehen. Wenn sie in in die Nähe der Treppe geht, pfeift der Beuler im Nachbarraum bedrohlich auf. Wenn sie die Treppe hochgeht, dann explodiert der Beuler und das Spiel ist vorbei.
 * Wenn die Oma die Sicherung im Elektroraum wieder reinschraubt, explodiert der Beuler. Dadurch bricht ein Wasserrohr im Heizungsraum und der Keller wird geflutet. Ein Teil der Wand im Vorratsraum bricht weg. Dahinter ist eine Tür zu sehen.
