@@ -50,8 +50,42 @@
 * Die Kiste darf nicht Kaput gehen oder zu lange außerhalb der Sichtweite bleiben
 
 **Wechsel in den nächsten Zustand**
+* Die Oma betritt den Werkraum. Dort ist es sehr dunkel so das die Panik schnell steigt.
+   * Betätigt der Spieler den Lichtschalter glüht die Birne schnell auf und Platz dann, dadurch springt die Sicherung heraus.
+
+### Spielzustand 4:
+
+> Die Oma steht im Werkraum, die Kiste zu ihren Füßen (abgelegt um das licht anzuschalten). 
+
+**Ausgangssituation**
+* Der Keller ist Stockdunkel. 
+    * Vor der Werkraumtür scheint dämmriges Licht durch ein Kellerfenster.
+    * Im Eingangsbereich des Werkraums liegt eine Taschenlampe. 
+* Der Boiler brummt und Pfeift.
+* Der Keller sieht Modrig aus. Ungeziefer (Ratten). Die Treppe ist Morsch.
+
+
+**Niederlage durch**
+* Siehe oben
+* Beulerexplosion:
+   * Der druck im Boiler steigt rapide an, falls die Oma die Treppe hoch geht. Er explodiert kurz bevor die Oma oben ist, Zerstört die Wand und die Treppe. Die Oma stirbt durch den Boiler bzw. den Sturz von der Zerstörten Treppe.
+
+**Wechsel in den nächsten Zustand**
+* Einschalten des Stroms im Elektroraum. Um dort hin zu gelangen muss der Spieler geschickt die Taschenlampe ablegen und die Kiste von A nach B zu Tragen.
+
+*****
+
+### Spielzustand X:
+
+> 
+
+**Ausgangssituation**
+
+**Niederlage durch**
+
+**Wechsel in den nächsten Zustand**
+
 *******
-* Die Oma muss in den Werkraum um einen Akkuschrauber zu holen. Wenn sie den Raum betritt brennt die Glühbirne in dem Raum durch und die Sicherung springt raus. Eine Taschenlampe leuchtet sie an.
 * Die Oma muss in den Elektroraum um das Licht zu reparieren. Dazu muss sie die Taschenlampe immer so positionieren, dass sie und die Kiste im Licht stehen. Wenn sie in in die Nähe der Treppe geht, pfeift der Beuler im Nachbarraum bedrohlich auf. Wenn sie die Treppe hochgeht, dann explodiert der Beuler und das Spiel ist vorbei.
 * Wenn die Oma die Sicherung im Elektroraum wieder reinschraubt, explodiert der Beuler. Dadurch bricht ein Wasserrohr im Heizungsraum und der Keller wird geflutet. Ein Teil der Wand im Vorratsraum bricht weg. Dahinter ist eine Tür zu sehen.
 * Die Oma muss im Waschkeller einen Stapel Wäsche von dem Abfluss entfernen um einen Teil des Wassers abzulassen.
