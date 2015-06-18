@@ -3,11 +3,15 @@
 ### Spielzustand 1:
 > Die Oma betritt die Kellertreppe von oben. Der Spieler erhällt den Auftrag eine Kiste mit Weihnachtsschmuck (oder Fotoalben (wertvolle Erinnerungen)) zu besorgen.
 
+**Ausgangssituation**
 * Der Keller sieht sehr gewöhnlich aus. 
 * Die Kiste befindet sich im Gerümpelkeller, sieht steht auf einer Ablage an der Kante.
   * Kommt die Oma ihr nahe fällt sie von der Ablage herunter
      * → erhöhter Herzschlag, Schmerzen? → Die Kiste ist wichtig und darf nicht Kaput oder Verloren gehen.
+**Niederlage durch**
+* Die Kiste darf nicht Kaput gehen oder zu lange außerhalb der Sichtweite bleiben
 
+**Wechsel in den nächsten Zustand**
 * Die Oma versucht den Keller mit der Kiste zu Verlassen.
 * Zum Öffnen von Türen muss die Kiste abgestellt werden. Am Kopf der Treppe, wenn die Kellertür geöffnet werden soll, verschwindet die Kiste. (Schleifspuren auf dem Boden?)
 
@@ -15,8 +19,17 @@
 
 > Die Oma steht am Kopf der Treppe. Die Kiste ist verschwunden und der Keller lässt sich nicht verlassen. (Oma gerät in Panik bis die Kiste in Sichtweite ist ?)
 
+**Ausgangssituation**
 * Die Objekte im Gerümpelkeller wurden leicht umgestellt
 * Die Kiste befindet sich in der nähe ihrer ursprünglichen Position
+
+**Niederlage durch**
+* Der Spieler hat zwar viel zeit, jedoch nicht unendlich viel, die Kiste wieder zu finden
+   * Mit zunehmender Zeit erhöht sich die Panik der Oma → Illusionen, Schatten, Schemen → steigern die Panik zusätzlich
+   * Sieht die Oma die Kiste beginnt Sie sich zu beruhigen
+* Die Kiste darf nicht Kaput gehen oder zu lange außerhalb der Sichtweite bleiben
+
+**Wechsel in den nächsten Zustand**
 * Hebt die Oma die Kiste auf, ist für den Spieler hörber, dass jemand an der Kellertür arbeitet (Akkuschrauber)
    * Kurz bevor der Spieler den Gerümpelkeller verlässt (oder nach einer gewissen zeit?), hört man jemanden die Treppe herunter stürmen und kurz darauf eine Tür zuschlagen.
    * Der Boiler beginnt zu brummen.
@@ -27,11 +40,16 @@
 
 > Die Oma steht am Kopf der Treppe. Die Kiste in der Hand. Die Tür zum Keller verschlossen.
 
+**Ausgangssituation**
 * Der Keller wirkt düsterer (tiefere schatten, leichte risse an den wänden, ungeziefer (spinnen))
 * Das Boiler-brummen ist klar zu hören
 * Die Objekte im Gerümpelkeller wurden leicht umgestellt
 
+**Niederlage durch**
+* Kiste und Oma dürfen sich nicht zu lange im dunklen befinden → Panik steigt → illusionen
+* Die Kiste darf nicht Kaput gehen oder zu lange außerhalb der Sichtweite bleiben
 
+**Wechsel in den nächsten Zustand**
 *******
 * Die Oma muss in den Werkraum um einen Akkuschrauber zu holen. Wenn sie den Raum betritt brennt die Glühbirne in dem Raum durch und die Sicherung springt raus. Eine Taschenlampe leuchtet sie an.
 * Die Oma muss in den Elektroraum um das Licht zu reparieren. Dazu muss sie die Taschenlampe immer so positionieren, dass sie und die Kiste im Licht stehen. Wenn sie in in die Nähe der Treppe geht, pfeift der Beuler im Nachbarraum bedrohlich auf. Wenn sie die Treppe hochgeht, dann explodiert der Beuler und das Spiel ist vorbei.
