@@ -8,6 +8,7 @@
 
 # Informationsmaterial
 * [Why Are Things Creepy? - Youtube](https://www.youtube.com/watch?v=PEikGKDVsCc)
+* [Wasserboiler Explosion](https://www.youtube.com/watch?v=dRqEG0n2wOI)
 
 # Veraltet
 * [Spielablauf in Google Docs](https://docs.google.com/document/d/16Ywe-vGYAPlWCpHGnTPfjF1UzaWwu75NrPV6FHrtHgI/edit): Ausführlicher Spielablauf mit zusätzlichen Ideen
