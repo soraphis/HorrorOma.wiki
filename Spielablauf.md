@@ -83,18 +83,30 @@ Spielablauf um das Spielziel möglichst schnell zu erreichen:
 **Wechsel in den nächsten Zustand**
 * Abschalten des Stroms im Elektroraum.
 
-### Spielzustand X:
+### Spielzustand 5:
 
-> Die Oma macht im Elektroraum. Die Sicherung aus 
+> Die Oma macht im Elektroraum. Die Sicherung aus. 
 
 **Ausgangssituation**
 * Der Keller sieht Modrig aus. Ungeziefer (Ratten). Die Treppe ist Morsch.
+* Durch Boilerexplosion stärkerer Wasserrohrbruch.
+   * Wasserpatscher geräusche (jemand läuft durch den keller)
+* Der Keller ist dunkel
+   * kerzen gegen dunkelheit
 
+**Wechsel in den nächsten Zustand**
+Wasser abstellen im Waschkeller
+
+### Spielzustand 6:
+
+> Die Oma ist im Waschkeller und hat das Wasser abgestellt, es läuft ab auf Kniehöhe.
+
+**Ausgangssituation**
+* Der Keller ist feucht, Wasser knöchel hoch.
 
 **Niederlage durch**
 
 **Wechsel in den nächsten Zustand**
-
 
 *****
 
