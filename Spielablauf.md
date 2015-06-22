@@ -1,15 +1,15 @@
 ## Spielablauf um das Spielziel möglichst schnell zu erreichen:
 
 Spielablauf um das Spielziel möglichst schnell zu erreichen:
-* [[§1|Spielablauf#Spielzustand-1]] Die Oma ist im Keller und muss die Kiste aus dem Gerümpelkeller holen. 
+* [[§1|Spielablauf#spielzustand-1]] Die Oma ist im Keller und muss die Kiste aus dem Gerümpelkeller holen. 
 * Wenn die Oma mit der Kiste vor der Tür steht muss sie diese ablegen um die Tür zu öffnen. Während des Öffnens der Tür sieht die Oma die Kiste nicht. Wenn die Tür geöffnet wurde ist die Kiste verschwunden.
-* [[§2|Spielablauf#Spielzustand-2]] Die Oma muss die Kiste erneut aus dem Gerümpelkeller holen.
+* [[§2|Spielablauf#spielzustand-2]] Die Oma muss die Kiste erneut aus dem Gerümpelkeller holen.
 * Wenn die Oma mit der Kiste in der Nähe der Tür ist, hört sie einen Akkuschrauber und schnelle Schritte. Die Tür wurde zugeschraubt und kann nicht geöffnet werden.
-* [[§3|Spielablauf#Spielzustand-3]] Die Oma muss in den Werkraum um einen Akkuschrauber zu holen. Wenn sie den Raum betritt brennt die Glühbirne in dem Raum durch und die Sicherung springt raus. Eine Taschenlampe leuchtet sie an.
-* [[§4|Spielablauf#Spielzustand-4]] Die Oma muss in den Elektroraum um das Licht zu reparieren. Dazu muss sie die Taschenlampe immer so positionieren, dass sie und die Kiste im Licht stehen. Wenn sie in in die Nähe der Treppe geht, pfeift der Beuler im Nachbarraum bedrohlich auf. Wenn sie die Treppe hochgeht, dann explodiert der Beuler und das Spiel ist vorbei.
-* [[§5|Spielablauf#Spielzustand-5]] Wenn die Oma die Sicherung im Elektroraum wieder reinschraubt, explodiert der Beuler. Dadurch bricht ein Wasserrohr im Heizungsraum und der Keller wird geflutet. Ein Teil der Wand im Vorratsraum bricht weg. Dahinter ist eine Tür zu sehen.
-* [[§6|Spielablauf#Spielzustand-6]] Die Oma muss im Waschkeller einen Stapel Wäsche von dem Abfluss entfernen um einen Teil des Wassers abzulassen.
-* [[§7|Spielablauf#Spielzustand-7]] Die Oma muss mit der Kiste durch die Tür im Vorratsraum.
+* [[§3|Spielablauf#spielzustand-3]] Die Oma muss in den Werkraum um einen Akkuschrauber zu holen. Wenn sie den Raum betritt brennt die Glühbirne in dem Raum durch und die Sicherung springt raus. Eine Taschenlampe leuchtet sie an.
+* [[§4|Spielablauf#spielzustand-4]] Die Oma muss in den Elektroraum um das Licht zu reparieren. Dazu muss sie die Taschenlampe immer so positionieren, dass sie und die Kiste im Licht stehen. Wenn sie in in die Nähe der Treppe geht, pfeift der Beuler im Nachbarraum bedrohlich auf. Wenn sie die Treppe hochgeht, dann explodiert der Beuler und das Spiel ist vorbei.
+* [[§5|Spielablauf#spielzustand-5]] Wenn die Oma die Sicherung im Elektroraum wieder reinschraubt, explodiert der Beuler. Dadurch bricht ein Wasserrohr im Heizungsraum und der Keller wird geflutet. Ein Teil der Wand im Vorratsraum bricht weg. Dahinter ist eine Tür zu sehen.
+* [[§6|Spielablauf#spielzustand-6]] Die Oma muss im Waschkeller einen Stapel Wäsche von dem Abfluss entfernen um einen Teil des Wassers abzulassen.
+* [[§7|Spielablauf#spielzustand-7]] Die Oma muss mit der Kiste durch die Tür im Vorratsraum.
 
 ***********
 
