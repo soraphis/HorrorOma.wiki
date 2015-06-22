@@ -64,27 +64,37 @@ Spielablauf um das Spielziel möglichst schnell zu erreichen:
 
 **Wechsel in den nächsten Zustand**
 * Die Oma betritt den Werkraum. Dort ist es sehr dunkel so das die Panik schnell steigt.
-   * Betätigt der Spieler den Lichtschalter glüht die Birne schnell auf und Platz dann, dadurch springt die Sicherung heraus.
+   * Spieler betätigt den Lichtschalter
+       * glüht die Birne schnell auf und Platz dann, dadurch springt die Sicherung heraus.
+       * sirenen geräusch, vibrationen (erdbeben/ bomben?)
+       * wasserrohr bricht, Wasser pfütze und kapute lampenkabel blockieren den weg zum akkuschrauber
 
 ### Spielzustand 4:
 
 > Die Oma steht im Werkraum, die Kiste zu ihren Füßen (abgelegt um das licht anzuschalten). 
 
 **Ausgangssituation**
-* Der Keller ist Stockdunkel. 
-    * Vor der Werkraumtür scheint dämmriges Licht durch ein Kellerfenster.
-    * Im Eingangsbereich des Werkraums liegt eine Taschenlampe. 
+* Der Weg zum Akkuschrauber ist Blockirt.
 * Der Boiler brummt und Pfeift.
+
+**Niederlage durch**
+* Siehe oben
+
+**Wechsel in den nächsten Zustand**
+* Abschalten des Stroms im Elektroraum.
+
+### Spielzustand X:
+
+> Die Oma macht im Elektroraum. Die Sicherung aus 
+
+**Ausgangssituation**
 * Der Keller sieht Modrig aus. Ungeziefer (Ratten). Die Treppe ist Morsch.
 
 
 **Niederlage durch**
-* Siehe oben
-* Beulerexplosion:
-   * Der druck im Boiler steigt rapide an, falls die Oma die Treppe hoch geht. Er explodiert kurz bevor die Oma oben ist, Zerstört die Wand und die Treppe. Die Oma stirbt durch den Boiler bzw. den Sturz von der Zerstörten Treppe.
 
 **Wechsel in den nächsten Zustand**
-* Einschalten des Stroms im Elektroraum. Um dort hin zu gelangen muss der Spieler geschickt die Taschenlampe ablegen und die Kiste von A nach B zu Tragen.
+
 
 *****
 
