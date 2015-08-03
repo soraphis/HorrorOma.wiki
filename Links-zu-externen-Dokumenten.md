@@ -12,4 +12,5 @@
 
 # Veraltet
 * [Spielablauf in Google Docs](https://docs.google.com/document/d/16Ywe-vGYAPlWCpHGnTPfjF1UzaWwu75NrPV6FHrtHgI/edit): Ausführlicher Spielablauf mit zusätzlichen Ideen
+* [Neuer Spielablauf in Google Docs](https://docs.google.com/document/d/11AYolyxkzJdzu1SXQ06LlSvnzyP7Tz7XXiOQpPSe-jI/edit): Ausführlicher Spielablauf mit zusätzlichen Ideen
 * [Kellerkinder in Dropbox](https://www.dropbox.com/sh/y9xxmb7bnu94cay/AADc4NxSbbehleGaNxCHRupza?dl=0): Dokumente zur ursprünglichen Idee
